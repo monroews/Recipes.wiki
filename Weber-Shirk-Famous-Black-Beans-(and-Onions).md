@@ -24,4 +24,4 @@
 
 ## Eat them
 These beans are a hit on rice, tortillas, or corn chips and can be complemented with salad and cheese. Enjoy.
-![](https://photos.google.com/photo/AF1QipPeS2WIafTbZLRha6ZzoMrlr_eJziAnt0d-JR9M)
+![](https://photos.app.goo.gl/eZso8KXS2SW9hvnK9)

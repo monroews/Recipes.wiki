@@ -1,4 +1,4 @@
-![](/images/BeansRiceCheese.jpg)
+![](https://github.com/monroews/Recipes/raw/master/images/BeansRiceCheese.jpg)
 ## The beans
 * 6 cups of dry black beans
 * rinse (and remove any rocks!)

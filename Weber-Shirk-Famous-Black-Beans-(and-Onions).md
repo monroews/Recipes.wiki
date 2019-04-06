@@ -1,0 +1,26 @@
+## The beans
+6 cups of dry black beans
+rinse (and remove any rocks!)
+pour into 6 quart pressure cooker (or Instant Pot)
+Add water to maximum fill line
+Cook at high pressure for 20 minutes
+Let sit for about 20 minutes and then slowly vent the pressure
+Pour the beans into a strainer
+Rinse the beans with water
+Pour the beans into a big bowl
+Add the following 
+1 - 24 oz jar Medium Salsa
+1 - 14.5 oz can of crushed tomatoes
+1 - Tablespoon salt
+2 Tablespoons of chili garlic hot sauce or sriracha sauce
+Use an immersion blender on this mixture. It is okay if not all of the beans are smashed!
+
+## The onions
+5 lbs onions (doesn't really matter what kind, but big ones take less time to process) And yes, this really is 5 lbs of onions!
+peel and dice (pieces can be 1 square cm)
+pour enough oil into the Instant Pot to cover the bottom
+pour the onions into the Instant Pot and saute on medium. Stir occasionally. This will likely take more than the 30 minutes to begin to get some browning. The goal is to get them to start turning a little brown as they begin to caramelize to get the rich umami taste.
+Add the onions to the smashed beans and stir (do not blend!)
+
+## Eat them
+These beans are a hit on rice, tortillas, or corn chips and can be complemented with salad and cheese. Enjoy.

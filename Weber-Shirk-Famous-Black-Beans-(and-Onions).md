@@ -11,7 +11,7 @@
 * Pour the beans into a big bowl
 * Add the following 
 1. 1 - 24 oz jar Medium Salsa
-1. 1 - 14.5 oz can of crushed tomatoes
+1. 1 - 28 oz can of crushed tomatoes
 1. 1 - Tablespoon salt
 1. 2 Tablespoons of chili garlic hot sauce or sriracha sauce
 * Use an immersion blender on this mixture. It is okay if not all of the beans are smashed!

@@ -24,7 +24,5 @@
 
 ## Eat them
 These beans are a hit on rice, tortillas, or corn chips and can be complemented with salad and cheese. Enjoy.
-![](images/BlackBeans.jpg)
 
-what
 ![](https://github.com/monroews/Recipes/raw/master/images/BlackBeans.jpg)

@@ -4,8 +4,8 @@
 * rinse (and remove any rocks!)
 * pour into 6 quart pressure cooker (or Instant Pot)
 * Add water to maximum fill line
-* Cook at high pressure for 20 minutes
-* Let sit for about 20 minutes and then slowly vent the pressure
+* Cook at high pressure for 40 minutes
+* If you aren't in a hurry just let it sit until the pressure drops. If you are in a hurry you can vent it, but it will tend to spray bean water!
 * Pour the beans into a strainer
 * Rinse the beans with water
 * Pour the beans into a big bowl
@@ -13,7 +13,7 @@
 1. 1 - 24 oz jar Medium Salsa
 1. 1 - 28 oz can of crushed tomatoes
 1. 1 - Tablespoon salt
-1. 2 Tablespoons of chili garlic hot sauce or sriracha sauce
+1. 2+ Tablespoons of chili garlic hot sauce or sriracha sauce
 * Use an immersion blender on this mixture. It is okay if not all of the beans are smashed!
 
 ## The onions
